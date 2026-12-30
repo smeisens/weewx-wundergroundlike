@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.2] - 2026-12-30
+
+### Added
+- `UPDATE_SOURCE` in `install.py`, so that weewx-watcher can find new versions
+
 ## [1.0.1] - 2026-10-21
 
 ### Fixed
