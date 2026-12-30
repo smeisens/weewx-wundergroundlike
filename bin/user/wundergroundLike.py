@@ -1,5 +1,5 @@
 #-----------------------------------------------------------------
-#         custom WundergroundLike uploader v1.0.1
+#         custom WundergroundLike uploader v1.0.2
 #
 #    Copyright (c) 2026 Sigi Meisenbichler <s.meisen@icloud.com>
 #
