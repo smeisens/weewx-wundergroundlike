@@ -11,7 +11,8 @@ from io import StringIO
 
 #-------- extension info -----------
 
-VERSION      = "1.0.1"
+UPDATE_SOURCE = 'github:smeisens/weewx-wundergroundlike'
+VERSION      = "1.0.2"
 NAME         = 'wundergroundLike'
 DESCRIPTION  = 'Post to a custom server_url that uses Weather Underground formatting'
 AUTHOR       = "Sigi Meisenbichler"
